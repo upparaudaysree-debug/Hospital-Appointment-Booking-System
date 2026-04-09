@@ -1,0 +1,361 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background-image: url("./assets/hospital.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+  background-color: rgba(11, 94, 215, 0.9);
+  color: white;
+  padding: 15px 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+}
+
+.logo {
+  margin: 0;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.welcome-text {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.nav-links a,
+.nav-links button {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Page Card */
+
+.page-card {
+  width: 85%;
+  max-width: 800px;
+
+  margin: 150px auto 40px auto;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  backdrop-filter: blur(4px);
+
+  padding: 30px;
+  border-radius: 12px;
+
+  box-shadow: 0 0 12px rgba(0,0,0,0.25);
+}
+
+.page-card h1,
+.page-card h3,
+.page-card p {
+  color: #0b2e59;
+  font-weight: 600;
+}
+
+/* Forms */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input,
+.form select,
+.form textarea,
+.form button,
+.appointment-card button {
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+.form input,
+.form select,
+.form textarea {
+  border: 1px solid #ccc;
+}
+
+.form button,
+.appointment-card button {
+  border: none;
+  background-color: #0b5ed7;
+  color: white;
+  cursor: pointer;
+}
+
+/* Doctors Section */
+
+.doctor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* Updated doctor card */
+
+.doctor-card {
+  border: 1px solid #ddd;
+
+  background: rgba(255,255,255,0.25);
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  text-align: center;
+
+  backdrop-filter: blur(4px);
+
+  transition: transform 0.2s ease;
+}
+
+.doctor-card:hover {
+  transform: scale(1.05);
+}
+
+/* Dashboard */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.dashboard-box {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard-box svg {
+  margin-bottom: 8px;
+}
+
+.dashboard-box h3 {
+  margin-top: 0;
+  color: #0b2e59;
+}
+
+/* Appointment */
+
+.appointment-card {
+  border: 1px solid #ddd;
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  backdrop-filter: blur(4px);
+}
+
+/* Profile */
+
+.profile-card {
+  margin-top: 20px;
+
+  background: rgba(255,255,255,0.25);
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  backdrop-filter: blur(4px);
+
+  font-size: 18px;
+}
+
+/* Logout Button */
+
+.logout-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.doctor-card svg {
+  margin-bottom: 10px;
+}
+
+.available-text {
+  color: green !important;
+  font-weight: bold !important;
+}
+.book-now-btn {
+  margin-top: 10px;
+  background-color: #0b5ed7;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.book-now-btn:hover {
+  background-color: #094db1;
+}
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-overlay {
+  width: 80%;
+  max-width: 800px;
+  text-align: center;
+  padding: 40px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+}
+
+.home-overlay h1 {
+  color: #0b2e59;
+  margin-bottom: 20px;
+}
+
+.home-overlay p {
+  color: #0b2e59;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.home-buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.home-buttons button {
+  background-color: #0b5ed7;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.home-buttons button:hover {
+  background-color: #094db1;
+}
+.status-booked {
+  color: green;
+  font-weight: bold;
+}
+
+.status-cancelled {
+  color: red;
+  font-weight: bold;
+}
+.appointment-card button {
+  margin-top: 10px;
+}
+.status-approved {
+  color: green;
+  font-weight: bold;
+}
+
+.status-rejected {
+  color: red;
+  font-weight: bold;
+}
+
+.admin-btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.approve-btn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reject-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.status-approved{
+color:green;
+font-weight:bold;
+}
+
+.status-rejected{
+color:red;
+font-weight:bold;
+}
